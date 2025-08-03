@@ -46,3 +46,75 @@ Gas used: 16042867
 
 If you wish to simulate on-chain transactions pass a RPC URL.
 ```
+
+## deployment
+```
+$ forge script script/MingToken.s.sol --broadcast --verify --rpc-url 'https://sepolia.infura.io/v3/df5f76bf344d403ab256b967420ef361' --sender 0x06159453E00a00C05E15E5268355bbBf83d75948  --private-key $PRIVATE_KE
+Y
+[⠑] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  Proxy deployed to 0x6A5aE47F64A5a5cf924a00CCE7c2982dcD2DF8A5
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 11155111
+
+Estimated gas price: 0.002095716 gwei
+
+Estimated total gas used for script: 3269312
+
+Estimated amount required: 0.000006851549467392 ETH
+
+==========================
+
+##### sepolia
+✅  [Success] Hash: 0x16661f7da442e25d3256ca4bcd4bebee6bb7e238741c15b787af5868d1ed8663
+Contract Address: 0x145AdB03d97276BC3739527153A157f40fF8fE52
+Block: 8904071
+Paid: 0.00000201113871728 ETH (1342880 gas * 0.001497631 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0x5ae136069e1ab7afd61aacc526dc1af4383ba992d70e9ac49f6721a5b08bf875
+Contract Address: 0x6A5aE47F64A5a5cf924a00CCE7c2982dcD2DF8A5
+Block: 8904074
+Paid: 0.000001794713651432 ETH (1171976 gas * 0.001531357 gwei)
+
+✅ Sequence #1 on sepolia | Total Paid: 0.000003805852368712 ETH (2514856 gas * avg 0.001514494 gwei)
+                                                                                 
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+##
+Start verification for (3) contracts
+Start verifying contract `0x145AdB03d97276BC3739527153A157f40fF8fE52` deployed on sepolia
+EVM version: cancun
+Compiler version: 0.8.30
+Attempting to verify on Sourcify. Pass the --etherscan-api-key <API_KEY> to verify on Etherscan, or use the --verifier flag to verify on another provider.
+
+Submitting verification for [MingToken] "0x145AdB03d97276BC3739527153A157f40fF8fE52".
+Contract successfully verified
+Start verifying contract `0x6A5aE47F64A5a5cf924a00CCE7c2982dcD2DF8A5` deployed on sepolia
+EVM version: cancun
+Compiler version: 0.8.30
+Constructor args: 000000000000000000000000145adb03d97276bc3739527153a157f40ff8fe5200000000000000000000000006159453e00a00c05e15e5268355bbbf83d7594800000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000024c4d66de800000000000000000000000006159453e00a00c05e15e5268355bbbf83d7594800000000000000000000000000000000000000000000000000000000
+Attempting to verify on Sourcify. Pass the --etherscan-api-key <API_KEY> to verify on Etherscan, or use the --verifier flag to verify on another provider.
+
+Submitting verification for [TransparentUpgradeableProxy] "0x6A5aE47F64A5a5cf924a00CCE7c2982dcD2DF8A5".
+Contract successfully verified
+Start verifying contract `0x025B4f74835f07a2C5405B49FebdC2D108A49eb9` deployed on sepolia
+EVM version: cancun
+Compiler version: 0.8.30
+Constructor args: 00000000000000000000000006159453e00a00c05e15e5268355bbbf83d75948
+Attempting to verify on Sourcify. Pass the --etherscan-api-key <API_KEY> to verify on Etherscan, or use the --verifier flag to verify on another provider.
+
+Submitting verification for [ProxyAdmin] "0x025B4f74835f07a2C5405B49FebdC2D108A49eb9".
+Contract successfully verified
+All (3) contracts were verified!
+```
