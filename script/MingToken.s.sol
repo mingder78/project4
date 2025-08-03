@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// sPDX-License-Identifier: MIT
 pragma solidity ^0.8.27;
 
 import {Script} from "forge-std/Script.sol";
@@ -11,10 +11,9 @@ contract MingTokenScript is Script {
 
   function run() public {
     // TODO: Set addresses for the variables below, then uncomment the following section:
-    /*
     vm.startBroadcast();
-    address initialOwner = <Set initialOwner address here>;
-    address recipient = <Set recipient address here>;
+    address initialOwner = 0x06159453E00a00C05E15E5268355bbBf83d75948;
+    address recipient = 0x06159453E00a00C05E15E5268355bbBf83d75948;
     address proxy = Upgrades.deployTransparentProxy(
       "MingToken.sol",
       initialOwner,
@@ -23,6 +22,5 @@ contract MingTokenScript is Script {
     MingToken instance = MingToken(proxy);
     console.log("Proxy deployed to %s", address(instance));
     vm.stopBroadcast();
-    */
   }
 }
